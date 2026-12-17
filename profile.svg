@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 260" width="1000" height="260">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#f6f8fc"/>
+      <stop offset=".58" stop-color="#e6edff"/>
+      <stop offset="1" stop-color="#c7d6ff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#fff" stop-opacity=".55"/>
+      <stop offset=".4" stop-color="#a5dcff" stop-opacity=".09"/>
+      <stop offset=".72" stop-color="#315fe8" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#302181" stop-opacity=".38"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".2" y2="1">
+      <stop stop-color="white"/>
+      <stop offset=".5" stop-color="#739dfa"/>
+      <stop offset="1" stop-color="#4136aa"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="260" rx="24"/></clipPath>
+    <ellipse id="lens" rx="88" ry="196" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.4"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="260" fill="url(#sky)"/>
+    <use xlink:href="#lens" transform="translate(535.0 275.0) rotate(-53.0)"/>
+    <use xlink:href="#lens" transform="translate(544.5 272.0) rotate(-50.1)"/>
+    <use xlink:href="#lens" transform="translate(554.1 268.5) rotate(-47.1)"/>
+    <use xlink:href="#lens" transform="translate(563.6 264.6) rotate(-44.2)"/>
+    <use xlink:href="#lens" transform="translate(573.1 260.1) rotate(-41.2)"/>
+    <use xlink:href="#lens" transform="translate(582.7 255.2) rotate(-38.3)"/>
+    <use xlink:href="#lens" transform="translate(592.2 249.9) rotate(-35.3)"/>
+    <use xlink:href="#lens" transform="translate(601.8 244.2) rotate(-32.4)"/>
+    <use xlink:href="#lens" transform="translate(611.3 238.1) rotate(-29.4)"/>
+    <use xlink:href="#lens" transform="translate(620.8 231.7) rotate(-26.5)"/>
+    <use xlink:href="#lens" transform="translate(630.4 225.0) rotate(-23.6)"/>
+    <use xlink:href="#lens" transform="translate(639.9 218.1) rotate(-20.6)"/>
+    <use xlink:href="#lens" transform="translate(649.4 211.0) rotate(-17.7)"/>
+    <use xlink:href="#lens" transform="translate(659.0 203.8) rotate(-14.7)"/>
+    <use xlink:href="#lens" transform="translate(668.5 196.5) rotate(-11.8)"/>
+    <use xlink:href="#lens" transform="translate(678.1 189.2) rotate(-8.8)"/>
+    <use xlink:href="#lens" transform="translate(687.6 182.0) rotate(-5.9)"/>
+    <use xlink:href="#lens" transform="translate(697.1 174.9) rotate(-2.9)"/>
+    <use xlink:href="#lens" transform="translate(706.7 167.9) rotate(0.0)"/>
+    <use xlink:href="#lens" transform="translate(716.2 161.2) rotate(2.9)"/>
+    <use xlink:href="#lens" transform="translate(725.7 154.7) rotate(5.9)"/>
+    <use xlink:href="#lens" transform="translate(735.3 148.5) rotate(8.8)"/>
+    <use xlink:href="#lens" transform="translate(744.8 142.7) rotate(11.8)"/>
+    <use xlink:href="#lens" transform="translate(754.4 137.2) rotate(14.7)"/>
+    <use xlink:href="#lens" transform="translate(763.9 132.2) rotate(17.7)"/>
+    <use xlink:href="#lens" transform="translate(773.4 127.6) rotate(20.6)"/>
+    <use xlink:href="#lens" transform="translate(783.0 123.5) rotate(23.6)"/>
+    <use xlink:href="#lens" transform="translate(792.5 119.9) rotate(26.5)"/>
+    <use xlink:href="#lens" transform="translate(802.0 116.8) rotate(29.4)"/>
+    <use xlink:href="#lens" transform="translate(811.6 114.2) rotate(32.4)"/>
+    <use xlink:href="#lens" transform="translate(821.1 112.1) rotate(35.3)"/>
+    <use xlink:href="#lens" transform="translate(830.6 110.5) rotate(38.3)"/>
+    <use xlink:href="#lens" transform="translate(840.2 109.4) rotate(41.2)"/>
+    <use xlink:href="#lens" transform="translate(849.7 108.7) rotate(44.2)"/>
+    <use xlink:href="#lens" transform="translate(859.3 108.5) rotate(47.1)"/>
+    <use xlink:href="#lens" transform="translate(868.8 108.6) rotate(50.1)"/>
+    <use xlink:href="#lens" transform="translate(878.3 109.2) rotate(53.0)"/>
+    <use xlink:href="#lens" transform="translate(887.9 110.1) rotate(55.9)"/>
+    <use xlink:href="#lens" transform="translate(897.4 111.3) rotate(58.9)"/>
+    <use xlink:href="#lens" transform="translate(906.9 112.7) rotate(61.8)"/>
+    <use xlink:href="#lens" transform="translate(916.5 114.3) rotate(64.8)"/>
+    <use xlink:href="#lens" transform="translate(926.0 116.0) rotate(67.7)"/>
+    <use xlink:href="#lens" transform="translate(935.6 117.8) rotate(70.7)"/>
+    <use xlink:href="#lens" transform="translate(945.1 119.6) rotate(73.6)"/>
+    <use xlink:href="#lens" transform="translate(954.6 121.4) rotate(76.6)"/>
+    <use xlink:href="#lens" transform="translate(964.2 123.1) rotate(79.5)"/>
+    <use xlink:href="#lens" transform="translate(973.7 124.7) rotate(82.4)"/>
+    <use xlink:href="#lens" transform="translate(983.2 126.1) rotate(85.4)"/>
+    <use xlink:href="#lens" transform="translate(992.8 127.2) rotate(88.3)"/>
+    <use xlink:href="#lens" transform="translate(1002.3 128.0) rotate(91.3)"/>
+    <use xlink:href="#lens" transform="translate(1011.9 128.5) rotate(94.2)"/>
+    <use xlink:href="#lens" transform="translate(1021.4 128.6) rotate(97.2)"/>
+    <use xlink:href="#lens" transform="translate(1030.9 128.3) rotate(100.1)"/>
+    <use xlink:href="#lens" transform="translate(1040.5 127.6) rotate(103.1)"/>
+    <use xlink:href="#lens" transform="translate(1050.0 126.4) rotate(106.0)"/>
+  </g>
+  <g font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="54" y="140" font-size="86" font-weight="700" letter-spacing="-5" fill="#111932">ZorIgn</text>
+    <text x="59" y="189" font-size="28" letter-spacing="-.7" fill="#425477">Applied AI Engineering</text>
+  </g>
+</svg>
